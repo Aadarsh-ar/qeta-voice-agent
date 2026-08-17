@@ -1,0 +1,11 @@
+{
+  "room_name": "test-14155550199-2565",
+  "phone_number": "+14155550199",
+  "started_at": "2026-08-08T20:04:50.819147",
+  "ended_at": "2026-08-08T20:05:01.132302",
+  "duration_seconds": 10.313170909881592,
+  "status": "completed",
+  "voice": "aura-asteria-en",
+  "model": "groq",
+  "transcript": []
+}

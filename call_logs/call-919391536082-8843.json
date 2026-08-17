@@ -1,0 +1,137 @@
+{
+  "room_name": "call-919391536082-8843",
+  "phone_number": "+919391536082",
+  "started_at": "2026-08-08T20:15:17.002417",
+  "ended_at": "2026-08-08T20:17:03.519208",
+  "duration_seconds": 106.51680588722229,
+  "status": "completed",
+  "voice": "aura-asteria-en",
+  "model": "groq",
+  "transcript": [
+    {
+      "role": "user",
+      "text": "I need",
+      "timestamp": 1786200330.296405
+    },
+    {
+      "role": "user",
+      "text": "I need something",
+      "timestamp": 1786200331.1099808
+    },
+    {
+      "role": "user",
+      "text": "about your",
+      "timestamp": 1786200332.0969138
+    },
+    {
+      "role": "user",
+      "text": "about your company.",
+      "timestamp": 1786200332.567159
+    },
+    {
+      "role": "user",
+      "text": "Hello?",
+      "timestamp": 1786200337.3102562
+    },
+    {
+      "role": "user",
+      "text": "I need some jam",
+      "timestamp": 1786200340.295271
+    },
+    {
+      "role": "user",
+      "text": "I need some demo about your company.",
+      "timestamp": 1786200341.303164
+    },
+    {
+      "role": "user",
+      "text": "I need something about your company.",
+      "timestamp": 1786200342.336092
+    },
+    {
+      "role": "user",
+      "text": "Yes. I need to book",
+      "timestamp": 1786200357.6008298
+    },
+    {
+      "role": "user",
+      "text": "Yes. I need to book an appointment.",
+      "timestamp": 1786200358.668496
+    },
+    {
+      "role": "user",
+      "text": "Hello?",
+      "timestamp": 1786200363.387131
+    },
+    {
+      "role": "user",
+      "text": "I need to book an",
+      "timestamp": 1786200367.267916
+    },
+    {
+      "role": "user",
+      "text": "I need to book an appointment.",
+      "timestamp": 1786200367.9574962
+    },
+    {
+      "role": "user",
+      "text": "My phone number",
+      "timestamp": 1786200377.114239
+    },
+    {
+      "role": "user",
+      "text": "My phone number is",
+      "timestamp": 1786200377.668225
+    },
+    {
+      "role": "user",
+      "text": "my",
+      "timestamp": 1786200378.6290932
+    },
+    {
+      "role": "user",
+      "text": "my phone number is",
+      "timestamp": 1786200379.6332889
+    },
+    {
+      "role": "user",
+      "text": "my phone number is nine three nine one",
+      "timestamp": 1786200380.576959
+    },
+    {
+      "role": "user",
+      "text": "Yes.",
+      "timestamp": 1786200386.353567
+    },
+    {
+      "role": "user",
+      "text": "Yes.",
+      "timestamp": 1786200387.363446
+    },
+    {
+      "role": "user",
+      "text": "Yes.",
+      "timestamp": 1786200388.357899
+    },
+    {
+      "role": "user",
+      "text": "Yes.",
+      "timestamp": 1786200389.366457
+    },
+    {
+      "role": "user",
+      "text": "Hello?",
+      "timestamp": 1786200391.359209
+    },
+    {
+      "role": "user",
+      "text": "Today, 9PM.",
+      "timestamp": 1786200401.505101
+    },
+    {
+      "role": "user",
+      "text": "Today, 9PM.",
+      "timestamp": 1786200401.6698759
+    }
+  ]
+}

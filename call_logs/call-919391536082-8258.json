@@ -1,0 +1,11 @@
+{
+  "room_name": "call-919391536082-8258",
+  "phone_number": "+919391536082",
+  "started_at": "2026-08-03T11:08:29.563178",
+  "ended_at": "2026-08-03T11:09:00.606408",
+  "duration_seconds": 31.04324197769165,
+  "status": "completed",
+  "voice": null,
+  "model": null,
+  "transcript": []
+}

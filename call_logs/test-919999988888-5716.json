@@ -1,0 +1,11 @@
+{
+  "room_name": "test-919999988888-5716",
+  "phone_number": null,
+  "started_at": "2026-08-08T19:54:55.610441",
+  "ended_at": "2026-08-08T19:57:06.238043",
+  "duration_seconds": 130.62770628929138,
+  "status": "completed",
+  "voice": "aura-asteria-en",
+  "model": "groq",
+  "transcript": []
+}
